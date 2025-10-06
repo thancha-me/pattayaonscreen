@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattaya On Screen</title>
+
+  <!-- Preload Hero Image -->
+  <link rel="preload" as="image" href="https://via.placeholder.com/1200x800">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= Navbar ================= -->
+  <nav class="navbar">
+    <div class="logo">Pattaya On Screen</div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-links">
+      <li><a href="#section1">เล่าเรื่องเมืองพัทยา</a></li>
+      <li><a href="gotopattaya.html">มาเยือนเมืองพัทยา</a></li>
+      <li><a href="#section3">พัทยาเมืองภาพยนตร์</a></li>
+      <li><a href="#section4">เกี่ยวกับฉัน</a></li>
+    </ul>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle">☰</button>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <a href="#section1">เล่าเรื่องเมืองพัทยา</a>
+      <a href="gotopattaya.html">มาเยือนเมืองพัทยา</a>
+      <a href="#section3">พัทยาเมืองพัทยา</a>
+      <a href="#section4">เกี่ยวกับฉัน</a>
+    </div>
+  </nav>
+
+  <!-- ================= Hero Section ================= -->
+  <section id="section1" class="hero animate">
+    <picture>
+      <source media="(max-width:480px)" srcset="https://via.placeholder.com/480x800">
+      <source media="(max-width:768px)" srcset="https://via.placeholder.com/768x1024">
+      <source media="(max-width:1024px)" srcset="https://via.placeholder.com/1024x768">
+    <!---ขนาดรูป1200x800-->  <img src="pattayaonscreen.png" alt="Pattaya Hero Image">
+    </picture>
+    <div class="hero-text">
+      <h1>Pattaya on Screen</h1>
+      <p>Discover the beauty of Pattaya from street to screen</p>
+    </div>
+  </section>
+
+  <!-- ================= Section 2: Vision ================= -->
+  <section id="section2" class="vision animate">
+    <h2>vision</h2>
+    <div class="vision-items">
+      <div class="vision-item">
+        <div class="icon">🏖️</div>
+        <p>ชายหาดสวยงาม</p>
+      </div>
+      <div class="vision-item">
+        <div class="icon">🏙️</div>
+        <p>เมืองพัทยา</p>
+      </div>
+      <div class="vision-item">
+        <div class="icon">🍴</div>
+        <p>อาหารท้องถิ่น</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Section 3: Card Sliderขนาดรูป250x150================= -->
+  <section id="section3" class="new-coming animate">
+    <h2>มองเมืองใหม่: New Coming</h2>
+    <div class="cards-container">
+      <button class="prev">‹</button>
+      <div class="cards-wrapper">
+        <div class="cards-inner">
+          <div class="card"><img src="มองเมืองใหม่1.png" alt=""><p>Card 1</p></div>
+          <div class="card"><img src="มองเมืองใหม่1.png" alt=""><p>Card 2</p></div>
+          <div class="card"><img src="มองเมืองใหม่1.png" alt=""><p>Card 3</p></div>
+          <div class="card"><img src="มองเมืองใหม่1.png" alt=""><p>Card 4</p></div>
+          <div class="card"><img src="มองเมืองใหม่1.png" alt=""><p>Card 5</p></div>
+        </div>
+      </div>
+      <button class="next">›</button>
+    </div>
+    <div class="pagination-dots"></div>
+  </section>
+
+  <!-- ================= Section 4: Video ================= -->
+  <section id="section4" class="video-section animate">
+    <h2>เกี่ยวกับฉัน</h2>
+    <div class="video-box">
+   <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/wqyH-zvpKh8?si=cpmbWDFIeb12vs-I" title="YouTube video player" 
+   frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p>คำอธิบายวิดีโอเกี่ยวกับพัทยาและการท่องเที่ยว</p>
+  </section>
+
+  <!-- ================= Footerโลโก้ต้องขนาด150x50 ================= -->
+  <footer>
+    <div class="footer-logos">
+      <img src="โลโก้อพท.png" alt="Logo1">
+      <img src="Academic Journal of Humanities and Social Sciences Burapha.png" alt="Logo2">
+    </div>
+    <p>&copy; 2025 Pattaya On Screen</p>
+  </footer>
+
+</body>
+</html>
